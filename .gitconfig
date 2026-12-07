@@ -1,0 +1,6 @@
+[user]
+	name = Mira Teixeira
+	email = mira72-glitch@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
